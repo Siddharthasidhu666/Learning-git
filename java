@@ -1,2 +1,2 @@
 This is java project
-This is user1
+This is user2
